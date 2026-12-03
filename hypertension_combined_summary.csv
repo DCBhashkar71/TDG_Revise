@@ -1,0 +1,5 @@
+"Dataset","Shared_genes_significant","Shared_genes_tested","Percent","P_value"
+"GSE24752 (n=3 vs 3)",20,648,3.1,0.1102
+"GSE75360 (n=10 vs 11)",74,654,11.3,0.1188
+"Pooled (both datasets)",94,1302,7.2,0.032
+"Fisher's combined method",NA,NA,NA,0.0698
