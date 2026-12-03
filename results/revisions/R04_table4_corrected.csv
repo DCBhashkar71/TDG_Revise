@@ -1,0 +1,9 @@
+source,metric,full_network,LCC
+Local STRING v12.0 induced network (score>=700),Nodes,681,371.0
+Local STRING v12.0 induced network (score>=700),Edges,1006,977.0
+Local STRING v12.0 induced network (score>=700),Connected components,287,1.0
+Local STRING v12.0 induced network (score>=700),Average degree,2.95,5.27
+Local STRING v12.0 induced network (score>=700),Clustering coefficient (all nodes),0.166,0.286
+Local STRING v12.0 induced network (score>=700),Clustering coefficient (nodes with degree>=2),0.375,
+Local STRING v12.0 induced network (score>=700),Network diameter,-,12.0
+Local STRING v12.0 induced network (score>=700),Network density,0.0043,0.0142

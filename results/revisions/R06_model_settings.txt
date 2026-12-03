@@ -1,0 +1,3 @@
+seed=42; 5-fold stratified CV (shuffle, random_state=42); out-of-fold predictions;
+model=Stacking[RF(300,d6,balanced), XGB(300,d4,lr0.05,scale_pos_weight), LGBM(300,d4,lr0.05,balanced)] -> LogisticRegression(balanced);
+hyper-parameters fixed a priori (no search); bootstrap CIs with 2000 resamples.

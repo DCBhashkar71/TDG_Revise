@@ -1,0 +1,21 @@
+n,positives,prevalence,AUC,AUC_CI,PR_AUC,trait,role,features
+13397.0,1238.0,0.0924,0.857,0.846-0.867,0.435,metabolic_syndrome,consistency check (not independent),evidence
+13397.0,1238.0,0.0924,0.8,0.788-0.812,0.337,metabolic_syndrome,consistency check (not independent),bias only
+13397.0,1238.0,0.0924,0.876,0.866-0.885,0.48,metabolic_syndrome,consistency check (not independent),evidence + bias
+,,,0.076,0.066-0.085,,metabolic_syndrome,consistency check (not independent),GAIN: (evidence+bias) - bias
+13397.0,555.0,0.0414,0.767,0.745-0.789,0.184,coronary_artery_disease,held-out cardiometabolic outcome,evidence
+13397.0,555.0,0.0414,0.751,0.730-0.773,0.15,coronary_artery_disease,held-out cardiometabolic outcome,bias only
+13397.0,555.0,0.0414,0.803,0.784-0.821,0.212,coronary_artery_disease,held-out cardiometabolic outcome,evidence + bias
+,,,0.052,0.039-0.066,,coronary_artery_disease,held-out cardiometabolic outcome,GAIN: (evidence+bias) - bias
+13397.0,575.0,0.0429,0.702,0.679-0.726,0.111,schizophrenia,negative control,evidence
+13397.0,575.0,0.0429,0.71,0.688-0.732,0.127,schizophrenia,negative control,bias only
+13397.0,575.0,0.0429,0.742,0.720-0.764,0.156,schizophrenia,negative control,evidence + bias
+,,,0.032,0.019-0.047,,schizophrenia,negative control,GAIN: (evidence+bias) - bias
+13397.0,216.0,0.0161,0.561,0.519-0.600,0.029,multiple_sclerosis,negative control,evidence
+13397.0,216.0,0.0161,0.746,0.712-0.779,0.045,multiple_sclerosis,negative control,bias only
+13397.0,216.0,0.0161,0.739,0.706-0.770,0.04,multiple_sclerosis,negative control,evidence + bias
+,,,-0.008,-0.024-0.009,,multiple_sclerosis,negative control,GAIN: (evidence+bias) - bias
+13397.0,932.0,0.0696,0.655,0.635-0.674,0.137,myopia_refractive_error,negative control,evidence
+13397.0,932.0,0.0696,0.727,0.711-0.743,0.184,myopia_refractive_error,negative control,bias only
+13397.0,932.0,0.0696,0.736,0.720-0.753,0.197,myopia_refractive_error,negative control,evidence + bias
+,,,0.009,0.003-0.016,,myopia_refractive_error,negative control,GAIN: (evidence+bias) - bias

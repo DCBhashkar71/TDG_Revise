@@ -1,0 +1,6 @@
+filter_level,interactions,unique_drugs,hub_genes_with_any_drug,drugs_hitting_>=2_hubs
+1. all DGIdb interactions,1816,1451,16,230
+2. approved (DGIdb flag + ChEMBL phase 4),641,433,16,129
+3. + not withdrawn (ChEMBL),611,414,16,122
+4. + not oncology (ATC L01/L02 or curated),342,270,16,50
+5. + ChEMBL mechanism of action on the hub gene,36,31,5,0

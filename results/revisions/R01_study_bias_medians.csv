@@ -1,0 +1,5 @@
+group,gene_length,pubmed_count,string_degree,gwas_other_traits,n
+17 hubs,67166.0,3621.0,194.0,284.0,17
+690 shared (non-hub),86163.0,99.0,14.0,127.5,672
+no evidence,22505.0,18.0,1.0,0.0,7178
+other candidate genes,35928.0,71.0,12.0,20.0,12708

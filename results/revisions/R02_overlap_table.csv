@@ -1,0 +1,11 @@
+universe,comparison,N_universe,set_A,set_B,observed,expected,fold,fold_CI_low,fold_CI_high,p_hypergeom,p_FDR_BH
+all protein-coding genes,Hypertension vs Obesity,20575,3033.0,4908.0,1643,723.5,2.271,2.196,2.346,0.0,0.0
+all protein-coding genes,Hypertension vs T2D,20575,3033.0,2857.0,932,421.2,2.213,2.095,2.334,4.9457203840500715e-154,4.9457203840500715e-154
+all protein-coding genes,Obesity vs T2D,20575,4908.0,2857.0,1630,681.5,2.392,2.297,2.488,0.0,0.0
+all protein-coding genes,(Hyp ∩ Obesity) vs T2D,20575,1643.0,2857.0,689,228.1,3.02,2.847,3.195,3.3877737072040484e-191,4.517031609605398e-191
+all protein-coding genes,Three-way (independence: N·pH·pO·pT),20575,,,689,100.5,6.858,,,,
+protein-coding genes with any evidence,Hypertension vs Obesity,13397,3033.0,4908.0,1643,1111.1,1.479,1.43,1.527,6.832949279970525e-112,1.366589855994105e-111
+protein-coding genes with any evidence,Hypertension vs T2D,13397,3033.0,2857.0,932,646.8,1.441,1.364,1.52,2.371053150609722e-44,2.371053150609722e-44
+protein-coding genes with any evidence,Obesity vs T2D,13397,4908.0,2857.0,1630,1046.7,1.557,1.496,1.62,1.4827355020161171e-139,5.9309420080644684e-139
+protein-coding genes with any evidence,(Hyp ∩ Obesity) vs T2D,13397,1643.0,2857.0,689,350.4,1.966,1.854,2.08,8.908584943437821e-92,1.1878113257917094e-91
+protein-coding genes with any evidence,Three-way (independence: N·pH·pO·pT),13397,,,689,237.0,2.908,,,,

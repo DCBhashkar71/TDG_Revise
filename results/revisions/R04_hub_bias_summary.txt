@@ -1,0 +1,5 @@
+Spearman rho, LCC degree vs PubMed count: 0.641 (p=1.51e-44)
+Spearman rho, degree-adjusted propagation z vs PubMed count: -0.366 (p=3.11e-13)
+Median genome-wide PubMed percentile of the 17 hubs: 0.997 (min 0.976)
+Top-20 genes by degree-adjusted propagation z: COL2A1, ATXN2, GRIK4, CFL1, LMO1, EYA1, SCN5A, GRM5, HHIP, ALDH2, SOX7, SH2B3, PRKD1, GNA12, JMJD1C, MED31, SCN10A, GRIK1, LDB2, GRIA2
+Overlap of that top-20 with the 17 consensus hubs: 0 ()

@@ -1,0 +1,6 @@
+trait,role,gwas_records,trait_genes_all_biotypes,trait_genes_protein_coding,observed_overlap,pct_of_690,expected_uniform,fold_uniform,fold_CI,p_hypergeom,expected_matched,fold_vs_matched,matched_95pct_range,empirical_p_matched,hubs_in_trait,hub_genes
+metabolic_syndrome,consistency check (not independent),3752,1869,1238,305,44.3,41.5,7.357,6.734-7.988,8.339358718483929e-194,134.1,2.275,116-153,9.999000099990002e-05,4,"APOE, BDNF, LPL, PPARG"
+coronary_artery_disease,held-out cardiometabolic outcome,3948,742,555,126,18.3,18.6,6.78,5.735-7.926,3.239779851225105e-69,60.6,2.079,48-74,9.999000099990002e-05,4,"APOE, BDNF, LPL, SMAD3"
+schizophrenia,negative control,4114,837,575,88,12.8,19.3,4.57,3.711-5.545,9.693361401429534e-34,52.9,1.664,41-66,9.999000099990002e-05,1,PPARGC1A
+multiple_sclerosis,negative control,933,286,216,28,4.1,7.2,3.871,2.588-5.544,9.380256373127976e-10,23.3,1.199,15-32,0.17128287171282872,0,
+myopia_refractive_error,negative control,3289,1351,932,132,19.2,31.2,4.229,3.595-4.923,4.026454898669609e-47,85.8,1.539,71-101,9.999000099990002e-05,6,"APOE, BCL2, ESR1, IGF1, PPARGC1A, SMAD3"

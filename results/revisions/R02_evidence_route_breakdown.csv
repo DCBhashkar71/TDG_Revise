@@ -1,0 +1,7 @@
+disease,biotype,unfiltered,"genetic_only (GWAS/PheGenI p<5e-8, OT<0.1)","OT_only (globalScore>=0.1, no p<5e-8)",both,total_filtered,pct_of_protein_coding_genome
+hyp,all biotypes,9306,4375,74,51,4500,
+hyp,protein-coding,7090,2908,74,51,3033,14.7
+obesity,all biotypes,13915,7128,205,131,7464,
+obesity,protein-coding,10330,4573,205,130,4908,23.9
+t2d,all biotypes,10688,1589,1076,1090,3755,
+t2d,protein-coding,9309,697,1073,1087,2857,13.9

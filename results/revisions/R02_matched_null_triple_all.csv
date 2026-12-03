@@ -1,0 +1,5 @@
+universe,overlap,observed,matched_expected_mean,matched_null_2.5%,matched_null_97.5%,fold_vs_matched,z,empirical_p,n_perm,n_strata
+all protein-coding genes,H∩O,1643,1403.9,1363.0,1446.0,1.17,11.1,9.999000099990002e-05,10000,254
+all protein-coding genes,H∩T,932,809.2,772.0,847.0,1.152,6.45,9.999000099990002e-05,10000,254
+all protein-coding genes,O∩T,1630,1269.8,1228.0,1311.0,1.284,16.99,9.999000099990002e-05,10000,254
+all protein-coding genes,H∩O∩T,689,425.1,394.0,457.0,1.621,16.42,9.999000099990002e-05,10000,254

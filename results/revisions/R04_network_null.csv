@@ -1,0 +1,13 @@
+null_model,metric,observed,null_mean,null_sd,z,empirical_p,ratio_obs_to_null,n_perm
+degree-matched random gene sets (candidate background),edges,1006.0,574.289,51.6029,8.37,0.000999000999000999,1.752,1000
+degree-matched random gene sets (candidate background),lcc_nodes,371.0,282.657,20.2836,4.36,0.000999000999000999,1.313,1000
+degree-matched random gene sets (candidate background),lcc_edges,977.0,517.765,59.5704,7.71,0.000999000999000999,1.887,1000
+degree-matched random gene sets (candidate background),clustering_all_nodes,0.1664,0.1317,0.0142,2.45,0.00999000999000999,1.264,1000
+degree-matched random gene sets (candidate background),lcc_clustering,0.2858,0.2806,0.0306,0.17,0.45854145854145856,1.019,1000
+degree-matched random gene sets (candidate background),lcc_modularity,0.6137,0.7655,0.0327,-4.65,1.0,0.802,1000
+degree+length+PubMed+GWAS-matched random gene sets,edges,1006.0,701.537,59.895,5.08,0.000999000999000999,1.434,1000
+degree+length+PubMed+GWAS-matched random gene sets,lcc_nodes,371.0,327.178,15.8555,2.76,0.001998001998001998,1.134,1000
+degree+length+PubMed+GWAS-matched random gene sets,lcc_edges,977.0,664.111,62.9621,4.97,0.000999000999000999,1.471,1000
+degree+length+PubMed+GWAS-matched random gene sets,clustering_all_nodes,0.1664,0.1295,0.0136,2.71,0.002997002997002997,1.286,1000
+degree+length+PubMed+GWAS-matched random gene sets,lcc_clustering,0.2858,0.2523,0.0263,1.27,0.1038961038961039,1.132,1000
+degree+length+PubMed+GWAS-matched random gene sets,lcc_modularity,0.6137,0.6824,0.0387,-1.77,0.9590409590409591,0.899,1000

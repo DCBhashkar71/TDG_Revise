@@ -1,0 +1,5 @@
+universe,overlap,observed,matched_expected_mean,matched_null_2.5%,matched_null_97.5%,fold_vs_matched,z,empirical_p,n_perm,n_strata
+protein-coding genes with any evidence,H∩O,1643,1424.8,1383.0,1466.0,1.153,10.31,9.999000099990002e-05,10000,255
+protein-coding genes with any evidence,H∩T,932,825.1,786.0,863.0,1.129,5.52,9.999000099990002e-05,10000,255
+protein-coding genes with any evidence,O∩T,1630,1302.7,1261.0,1344.0,1.251,15.64,9.999000099990002e-05,10000,255
+protein-coding genes with any evidence,H∩O∩T,689,447.0,416.0,479.0,1.541,15.07,9.999000099990002e-05,10000,255

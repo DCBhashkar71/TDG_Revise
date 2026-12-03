@@ -1,0 +1,6 @@
+quantity,value
+MetS protein-coding genes (p<5e-8),1238
+... also genome-wide significant for hyp/obesity/T2D in the GWAS Catalog,1150 (92.9%)
+... in at least one discovery disease set,1165 (94.1%)
+... in all three discovery sets (i.e. among the shared genes),305
+MetS GWAS publications that also report a discovery trait (PubMed IDs),10/25
